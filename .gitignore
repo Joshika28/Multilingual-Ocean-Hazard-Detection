@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Model files (host separately)
+ocean_hazard_mbert/
+*.zip
+*.safetensors
+*.bin
+
+# Training outputs and checkpoints
+ocean_hazard_results/
+checkpoint-*/
+
+# Environment files
+.env
